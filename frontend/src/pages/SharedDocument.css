@@ -1,0 +1,53 @@
+.shared-document {
+  max-width: 600px;
+  margin: 50px auto;
+}
+
+.shared-document h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.document-preview {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.document-preview h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.document-preview p {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.verification-form {
+  margin-top: 20px;
+}
+
+.verification-form h3 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.download-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.error-card {
+  background: white;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.error-card h2 {
+  color: #dc3545;
+  margin-bottom: 15px;
+}
+

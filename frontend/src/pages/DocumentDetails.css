@@ -1,0 +1,52 @@
+.document-details {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.document-info-card {
+  margin-bottom: 30px;
+}
+
+.document-info-card h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.document-meta {
+  margin-bottom: 20px;
+}
+
+.document-meta p {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.share-section h3 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.share-link-result {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+}
+
+.share-link-result h4 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.share-link-box {
+  display: flex;
+  gap: 10px;
+}
+
+.share-link-box input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+

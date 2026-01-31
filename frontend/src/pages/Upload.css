@@ -1,0 +1,17 @@
+.upload-page {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.upload-page h1 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.form-group small {
+  display: block;
+  margin-top: 5px;
+  color: #666;
+  font-size: 12px;
+}
+
